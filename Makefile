@@ -1,6 +1,6 @@
 CC = cc
 CFLAGS = -Wall -Werror -Wextra
-SOURCES = printf.c 
+SOURCES = ft_printf.c 
 OBJECTS = $(SOURCES:.c=.o)
 NAME = libftprintf.a
 
@@ -10,7 +10,7 @@ LIBFT = $(LIBFT_PATH)/libft.a
 all: $(NAME)
 
 $(NAME): $(LIBFT) $(OBJECTS)
-	cp $(LIBFT) $(OBJECTS)
+	cp $(LIBFT) $(NAME)
 	ar rcs $(NAME) $(OBJECTS)
 
 $(LIBFT):
