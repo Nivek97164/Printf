@@ -1,12 +1,12 @@
 CC = cc
 CFLAGS = -Wall -Werror -Wextra
-SOURCES = ft_printf.c 
+SOURCES = ft_printf.c cspd_handler.c uxx_handler.c decimal_to_hexa.c utils.c
 OBJECTS = $(SOURCES:.c=.o)
 NAME = libftprintf.a
 
 LIBFT_PATH = ./libft
 LIBFT = $(LIBFT_PATH)/libft.a
-
+	
 all: $(NAME)
 
 $(NAME): $(LIBFT) $(OBJECTS)
