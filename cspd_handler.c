@@ -6,13 +6,13 @@
 /*   By: kevberna <kevberna@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 23:06:04 by kevberna          #+#    #+#             */
-/*   Updated: 2026/12/11 00:08:20 by kevberna         ###   ########.fr       */
+/*   Updated: 2026/12/15 00:37:33 by kevberna         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "ft_printf.h"
 
-int	handle_char(va_list list)
+int	handle_c(va_list list)
 {
 	int	c;
 
@@ -24,7 +24,7 @@ int	handle_char(va_list list)
 	return (1);
 }
 
-int	handle_string(va_list list)
+int	handle_s(va_list list)
 {
 	char	*s;
 
@@ -39,7 +39,7 @@ int	handle_string(va_list list)
 	return (ft_strlen(s));
 }
 
-int	handle_pointer(va_list list)
+int	handle_p(va_list list)
 {
 	unsigned long	nbr;
 	char			*s;
@@ -64,7 +64,7 @@ int	handle_pointer(va_list list)
 	return (len + 2);
 }
 
-int	handle_decimal(va_list list)
+int	handle_d(va_list list)
 {
 	int	nbr;
 	int	is_negative;

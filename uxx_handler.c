@@ -6,7 +6,7 @@
 /*   By: kevberna <kevberna@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 23:30:53 by kevberna          #+#    #+#             */
-/*   Updated: 2026/12/11 00:09:44 by kevberna         ###   ########.fr       */
+/*   Updated: 2026/12/15 00:36:51 by kevberna         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,7 +21,7 @@ int	handle_unsigned(va_list list)
 	return (count_len(nbr, 10));
 }
 
-int	handle_lower_hexa(va_list list)
+int	handle_x(va_list list)
 {
 	unsigned int	nbr;
 	char			*s;
@@ -37,7 +37,7 @@ int	handle_lower_hexa(va_list list)
 	return (len);
 }
 
-int	handle_upper_hexa(va_list list)
+int	handle_X(va_list list)
 {
 	unsigned int	nbr;
 	char			*s;

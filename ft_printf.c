@@ -6,7 +6,7 @@
 /*   By: kevberna <kevberna@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/01 11:43:44 by kevberna          #+#    #+#             */
-/*   Updated: 2026/12/11 00:12:52 by kevberna         ###   ########.fr       */
+/*   Updated: 2026/12/15 00:37:22 by kevberna         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,14 +18,14 @@ int	handle_format_insertion(int position, va_list args)
 	int			(*func)(va_list);
 	int			result;
 
-	format_handlers[0] = handle_char;
-	format_handlers[1] = handle_string;
-	format_handlers[2] = handle_pointer;
-	format_handlers[3] = handle_decimal;
-	format_handlers[4] = handle_decimal;
+	format_handlers[0] = handle_c;
+	format_handlers[1] = handle_s;
+	format_handlers[2] = handle_p;
+	format_handlers[3] = handle_d;
+	format_handlers[4] = handle_d;
 	format_handlers[5] = handle_unsigned;
-	format_handlers[6] = handle_lower_hexa;
-	format_handlers[7] = handle_upper_hexa;
+	format_handlers[6] = handle_x;
+	format_handlers[7] = handle_X;
 	func = format_handlers[position - 1];
 	result = func(args);
 	if (result == -1)
