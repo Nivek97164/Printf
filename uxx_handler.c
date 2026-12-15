@@ -21,7 +21,7 @@ int	handle_unsigned(va_list list)
 	return (count_len(nbr, 10));
 }
 
-int	handle_x(va_list list)
+int	handle_lower_x(va_list list)
 {
 	unsigned int	nbr;
 	char			*s;
@@ -37,7 +37,7 @@ int	handle_x(va_list list)
 	return (len);
 }
 
-int	handle_X(va_list list)
+int	handle_upper_x(va_list list)
 {
 	unsigned int	nbr;
 	char			*s;

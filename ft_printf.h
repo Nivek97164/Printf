@@ -6,7 +6,7 @@
 /*   By: kevberna <kevberna@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/01 11:30:45 by kevberna          #+#    #+#             */
-/*   Updated: 2026/12/15 00:36:39 by kevberna         ###   ########.fr       */
+/*   Updated: 2026/12/15 16:09:19 by kevberna         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,7 @@
 # define FT_PRINTF_H
 
 # define RANGE "cspdiuxX"
-# include "Libft/libft.h"
+# include "libft/libft.h"
 # include <stdarg.h>
 
 int		ft_printf(const char *format, ...);
@@ -31,7 +31,7 @@ int		handle_s(va_list list);
 int		handle_p(va_list list);
 int		handle_d(va_list list);
 int		handle_unsigned(va_list list);
-int		handle_x(va_list list);
-int		handle_X(va_list list);
+int		handle_lower_x(va_list list);
+int		handle_upper_x(va_list list);
 
 #endif

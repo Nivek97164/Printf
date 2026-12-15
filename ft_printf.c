@@ -24,8 +24,8 @@ int	handle_format_insertion(int position, va_list args)
 	format_handlers[3] = handle_d;
 	format_handlers[4] = handle_d;
 	format_handlers[5] = handle_unsigned;
-	format_handlers[6] = handle_x;
-	format_handlers[7] = handle_X;
+	format_handlers[6] = handle_lower_x;
+	format_handlers[7] = handle_upper_x;
 	func = format_handlers[position - 1];
 	result = func(args);
 	if (result == -1)
